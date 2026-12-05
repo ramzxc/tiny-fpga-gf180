@@ -5,9 +5,6 @@ UNITS
   DATABASE MICRONS 2000 ;
 END UNITS
 
-PROPERTYDEFINITIONS
-  MACRO expanded_util REAL ;
-END PROPERTYDEFINITIONS
 
 MACRO tt_um_tiny_fpga_ramzxc
   CLASS BLOCK ;
@@ -49480,7 +49477,6 @@ MACRO tt_um_tiny_fpga_ramzxc
       RECT 19.55 3.79 19.81 4.05 ;
       RECT 19.03 3.79 19.29 4.05 ;
   END
-  PROPERTY expanded_util 0.766 ;
 END tt_um_tiny_fpga_ramzxc
 
 END LIBRARY
