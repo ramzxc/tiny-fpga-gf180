@@ -341,7 +341,7 @@ MACRO tt_um_tiny_fpga_ramzxc
   END ena
   PIN clk
     DIRECTION INPUT ;
-    USE CLOCK ;
+    USE SIGNAL ;
     PORT
       LAYER Metal4 ;
         RECT 331.09 159.72 331.39 160.72 ;
