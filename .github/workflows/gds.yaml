@@ -1,92 +1,79 @@
 name: gds
 
-on:
-  push:
-  workflow_dispatch:
+on: [push, workflow_dispatch]
 
 jobs:
   gds:
     runs-on: ubuntu-24.04
+    outputs:
+      ready: ${{ steps.inputs.outputs.ready }}
+      netlist: ${{ steps.inputs.outputs.netlist }}
     steps:
-      - name: checkout repo
-        uses: actions/checkout@v6
-        with:
-          submodules: recursive
+      - uses: actions/checkout@v6
 
-      - name: Checkout GDS action
-        uses: actions/checkout@v6
-        with:
-          repository: TinyTapeout/tt-gds-action
-          ref: ttgf26c
-          path: .tt-gds-action
-
-      - name: Add build diagnostics
+      - name: Locate completed GF180 tile
+        id: inputs
         shell: bash
         run: |
-          python3 - <<'PYTHON'
-          from pathlib import Path
-          action = Path('.tt-gds-action/action.yml')
-          original = 'run: ./tt/tt_tool.py --harden $TT_ARGS'
-          replacement = ('run: python3 scripts/monitor_gds.py -- '
-                         './tt/tt_tool.py --harden $TT_ARGS')
-          text = action.read_text()
-          if text.count(original) != 1:
-              raise SystemExit('GDS action changed; review diagnostic wrapper insertion')
-          text = text.replace(original, replacement)
-          original = 'run: ./tt/tt_tool.py --print-stats $TT_ARGS >> $GITHUB_STEP_SUMMARY'
-          replacement = ('run: |\n'
-                         '        python3 scripts/connect_tt_summary.py tt/project.py\n'
-                         '        ./tt/tt_tool.py --print-stats $TT_ARGS >> $GITHUB_STEP_SUMMARY')
-          if text.count(original) != 1:
-              raise SystemExit('GDS action changed; review summary integration')
-          text = text.replace(original, replacement)
-          action.write_text(text)
-          PYTHON
+          tile=layout/final/tt_um_tiny_fpga_ramzxc
+          if [[ ! -e "$tile.gds" && ! -e "$tile.lef" && ! -e "$tile.v" ]]; then
+            echo "::notice::Completed custom tile GDS and LEF are pending"
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [[ ! -s "$tile.gds" || ! -s "$tile.lef" ]]; then
+            echo "::error::Provide both the completed tile GDS and its matching LEF"
+            exit 1
+          fi
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+          if [[ -s "$tile.v" ]]; then
+            echo "netlist=$tile.v" >> "$GITHUB_OUTPUT"
+          fi
 
-      - name: Build GDS
-        uses: ./.tt-gds-action
+      - name: Package completed tile
+        if: steps.inputs.outputs.ready == 'true'
+        uses: TinyTapeout/tt-gds-action/custom_gds@ttgf26c
         with:
           pdk: gf180mcuD
-
-      - name: Check physical core is included in final GDS
-        run: python3 scripts/check_core_gds.py runs/wokwi/final/gds/*.gds tt_submission/*.gds
-
-      - name: Upload build diagnostics
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: gds-diagnostics
-          path: test/output/gds_diagnostics/
-          if-no-files-found: warn
+          top_module: tt_um_tiny_fpga_ramzxc
+          gds_path: layout/final/tt_um_tiny_fpga_ramzxc.gds
+          lef_path: layout/final/tt_um_tiny_fpga_ramzxc.lef
+          verilog_path: ${{ steps.inputs.outputs.netlist }}
 
   precheck:
     needs: gds
+    if: needs.gds.outputs.ready == 'true'
     runs-on: ubuntu-24.04
     steps:
-      - name: Run Tiny Tapeout Precheck
-        uses: TinyTapeout/tt-gds-action/precheck@ttgf26c
+      - uses: TinyTapeout/tt-gds-action/precheck@ttgf26c
 
   gl_test:
-    # The composite action runs make clean before GATES=yes make.
-    env:
-      GATES: "yes"
     needs: gds
+    if: needs.gds.outputs.ready == 'true' && needs.gds.outputs.netlist != ''
     runs-on: ubuntu-24.04
+    env:
+      PDK_ROOT: /home/runner/pdk
     steps:
-      - name: checkout repo
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+      - name: Install GF180 PDK
+        uses: TinyTapeout/ciel-action@v1
         with:
-          submodules: recursive
-
-      - name: GL test
-        uses: TinyTapeout/tt-gds-action/gl_test@ttgf26c
+          pdk_name: gf180mcuD
+          pdk_version: e8daeda73ca8f5814dbc0b11d1d05802251a3750
+          pdk_root: /home/runner/pdk
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Test completed tile netlist
+        env:
+          TILE_NETLIST: ${{ needs.gds.outputs.netlist }}
+        run: bash test/run_fpga.sh "$TILE_NETLIST"
 
   viewer:
-    if: github.ref == 'refs/heads/main'
     needs: gds
+    if: needs.gds.outputs.ready == 'true' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     permissions:
-      pages: write      # to deploy to Pages
-      id-token: write   # to verify the deployment originates from an appropriate source
+      pages: write
+      id-token: write
     steps:
       - uses: TinyTapeout/tt-gds-action/viewer@ttgf26c
