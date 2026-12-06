@@ -12,7 +12,7 @@ module tb_serial_adder;
     supply0 vss;
 `endif
 
-    tt_um_tiny_fpga_ramzxc dut (
+    tt_um_tiny_sparse_acc_ramzxc dut (
 `ifdef USE_POWER_PINS
         .VPWR(vdd), .VGND(vss),
 `endif

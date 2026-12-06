@@ -1,10 +1,10 @@
 // IC Compiler II Version Y-2026.03 Verilog Writer
 // Generated on 12/6/2026 at 21:52:1
 // Library Name: design.ndm
-// Block Name: tt_um_tiny_fpga_ramzxc
+// Block Name: tt_um_tiny_sparse_acc_ramzxc
 // User Label: route
-// Write Command: write_verilog -exclude { all_physical_cells } /docker/projects/tapeout/ttgf26c/pnr/exports/20261206_215200_1796561521002889/tt_um_tiny_fpga_ramzxc.v
-module tt_um_tiny_fpga_ramzxc ( ui_in , uo_out , uio_in , uio_out , uio_oe , 
+// Write Command: write_verilog -exclude { all_physical_cells } /docker/projects/tapeout/ttgf26c/pnr/exports/20261206_215200_1796561521002889/tt_um_tiny_sparse_acc_ramzxc.v
+module tt_um_tiny_sparse_acc_ramzxc ( ui_in , uo_out , uio_in , uio_out , uio_oe , 
     ena , clk , rst_n , VPWR , VGND ) ;
 input  [7:0] ui_in ;
 output [7:0] uo_out ;

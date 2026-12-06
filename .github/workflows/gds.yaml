@@ -15,7 +15,7 @@ jobs:
         id: inputs
         shell: bash
         run: |
-          tile=layout/final/tt_um_tiny_fpga_ramzxc
+          tile=layout/final/tt_um_tiny_sparse_acc_ramzxc
           if [[ ! -e "$tile.gds" && ! -e "$tile.lef" && ! -e "$tile.v" ]]; then
             echo "::notice::Completed custom tile GDS and LEF are pending"
             echo "ready=false" >> "$GITHUB_OUTPUT"
@@ -35,9 +35,9 @@ jobs:
         uses: TinyTapeout/tt-gds-action/custom_gds@ttgf26c
         with:
           pdk: gf180mcuD
-          top_module: tt_um_tiny_fpga_ramzxc
-          gds_path: layout/final/tt_um_tiny_fpga_ramzxc.gds
-          lef_path: layout/final/tt_um_tiny_fpga_ramzxc.lef
+          top_module: tt_um_tiny_sparse_acc_ramzxc
+          gds_path: layout/final/tt_um_tiny_sparse_acc_ramzxc.gds
+          lef_path: layout/final/tt_um_tiny_sparse_acc_ramzxc.lef
           verilog_path: ${{ steps.inputs.outputs.netlist }}
 
   precheck:

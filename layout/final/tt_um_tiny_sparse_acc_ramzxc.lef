@@ -6,7 +6,7 @@ UNITS
 END UNITS
 
 
-MACRO tt_um_tiny_fpga_ramzxc
+MACRO tt_um_tiny_sparse_acc_ramzxc
   CLASS BLOCK ;
   ORIGIN 0 0 ;
   SIZE 346.64 BY 160.72 ;
@@ -55070,6 +55070,6 @@ MACRO tt_um_tiny_fpga_ramzxc
       RECT 51.95 2.11 52.21 2.37 ;
       RECT 16.11 2.11 16.37 2.37 ;
   END
-END tt_um_tiny_fpga_ramzxc
+END tt_um_tiny_sparse_acc_ramzxc
 
 END LIBRARY
