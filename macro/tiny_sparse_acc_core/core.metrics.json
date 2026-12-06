@@ -1,7 +1,0 @@
-{
-  "wire_length_um": 74909.935,
-  "routed_nets": 1635,
-  "definition": "NETS signal/clock route centerline length; excludes PG, via height and cell-internal metal",
-  "source_def_sha256": "46a648e239d72348b0b5356a9265d2fc9b82d5b7196a041facc3fd402a673918",
-  "packaged_gds_sha256": "ed6b87a8ee10badbb7c78acfdf4eccbe34195b6e1b4bf58ae3aead5c52f6dd8c"
-}

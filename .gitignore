@@ -28,3 +28,6 @@ test/output/
 
 # Local RTL rewrite workspace
 /rebuild/
+
+# Previous accelerator macro files
+/macro/tiny_sparse_acc_core/
