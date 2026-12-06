@@ -1,9 +1,9 @@
 // IC Compiler II Version Y-2026.03 Verilog Writer
-// Generated on 12/6/2026 at 19:6:27
+// Generated on 12/6/2026 at 21:52:1
 // Library Name: design.ndm
 // Block Name: tt_um_tiny_fpga_ramzxc
 // User Label: route
-// Write Command: write_verilog -exclude { all_physical_cells } /docker/projects/tapeout/ttgf26c/pnr/exports/20261206_190626_1796551586750746/tt_um_tiny_fpga_ramzxc.v
+// Write Command: write_verilog -exclude { all_physical_cells } /docker/projects/tapeout/ttgf26c/pnr/exports/20261206_215200_1796561521002889/tt_um_tiny_fpga_ramzxc.v
 module tt_um_tiny_fpga_ramzxc ( ui_in , uo_out , uio_in , uio_out , uio_oe , 
     ena , clk , rst_n , VPWR , VGND ) ;
 input  [7:0] ui_in ;
@@ -1458,6 +1458,22 @@ wire TT_SS_TUNE_20_NET ;
 wire TT_SS_TUNE_21_NET ;
 wire TT_SS_TUNE_22_NET ;
 wire TT_HOLD_SS_MARGIN_0_NET ;
+wire TT_SI_HOLD_A_0_NET ;
+wire TT_SI_HOLD_A_1_NET ;
+wire TT_SI_HOLD_A_2_NET ;
+wire TT_SI_HOLD_A_3_NET ;
+wire TT_SI_HOLD_A_4_NET ;
+wire TT_SI_HOLD_A_5_NET ;
+wire TT_SI_HOLD_A_6_NET ;
+wire TT_SI_HOLD_A_7_NET ;
+wire TT_SI_HOLD_A_8_NET ;
+wire TT_SI_HOLD_A_9_NET ;
+wire TT_SI_HOLD_A_10_NET ;
+wire TT_SI_HOLD_A_11_NET ;
+wire TT_SI_HOLD_A_12_NET ;
+wire TT_SI_HOLD_A_13_NET ;
+wire TT_SS_INBUF_NET ;
+wire TT_SI_HOLD_SLEW_0_NET ;
 
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_3_ ( .D ( n1011 ) , 
     .CLK ( TT_CLKCLONE_24_NET ) , .Q ( config_bits[3] ) , .VDD ( VPWR ) , 
@@ -1564,15 +1580,15 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_135_ ( .D ( n879 ) ,
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_139_ ( .D ( n875 ) , 
     .CLK ( ZCTSNET_8 ) , .Q ( config_bits[139] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_143_ ( .D ( n871 ) , 
-    .CLK ( ZCTSNET_6 ) , .Q ( config_bits[143] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_147_ ( .D ( n867 ) , 
-    .CLK ( ZCTSNET_21 ) , .Q ( config_bits[147] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_151_ ( .D ( n863 ) , 
-    .CLK ( ZCTSNET_21 ) , .Q ( config_bits[151] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_143_ ( 
+    .D ( TT_SI_HOLD_A_9_NET ) , .CLK ( ZCTSNET_6 ) , .Q ( config_bits[143] ) , 
+    .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_147_ ( 
+    .D ( TT_SI_HOLD_A_1_NET ) , .CLK ( ZCTSNET_21 ) , 
+    .Q ( config_bits[147] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_151_ ( 
+    .D ( TT_SI_HOLD_A_2_NET ) , .CLK ( ZCTSNET_21 ) , 
+    .Q ( config_bits[151] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_155_ ( .D ( n859 ) , 
     .CLK ( TT_CLKCLONE_3_NET ) , .Q ( config_bits[155] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
@@ -1648,9 +1664,9 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_247_ ( .D ( n767 ) ,
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_251_ ( .D ( n763 ) , 
     .CLK ( TT_CLKCLONE_2_NET ) , .Q ( config_bits[251] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_2_ ( .D ( n1012 ) , 
-    .CLK ( TT_CLKCLONE_24_NET ) , .Q ( config_bits[2] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_2_ ( 
+    .D ( TT_SI_HOLD_A_4_NET ) , .CLK ( TT_CLKCLONE_24_NET ) , 
+    .Q ( config_bits[2] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_6_ ( .D ( n1008 ) , 
     .CLK ( TT_CLKCLONE_24_NET ) , .Q ( config_bits[6] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
@@ -1756,12 +1772,12 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_138_ ( .D ( n876 ) ,
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_142_ ( .D ( n872 ) , 
     .CLK ( TT_CLKCLONE_11_NET ) , .Q ( config_bits[142] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_146_ ( .D ( n868 ) , 
-    .CLK ( ZCTSNET_20 ) , .Q ( config_bits[146] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_150_ ( .D ( n864 ) , 
-    .CLK ( ZCTSNET_20 ) , .Q ( config_bits[150] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_146_ ( 
+    .D ( TT_SI_HOLD_A_7_NET ) , .CLK ( ZCTSNET_20 ) , 
+    .Q ( config_bits[146] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_150_ ( 
+    .D ( TT_SI_HOLD_A_11_NET ) , .CLK ( ZCTSNET_20 ) , 
+    .Q ( config_bits[150] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_154_ ( .D ( n860 ) , 
     .CLK ( ZCTSNET_0 ) , .Q ( config_bits[154] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
@@ -1834,12 +1850,12 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_242_ ( .D ( n772 ) ,
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_246_ ( .D ( n768 ) , 
     .CLK ( TT_CLKCLONE_19_NET ) , .Q ( config_bits[246] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_250_ ( .D ( n764 ) , 
-    .CLK ( TT_CLKCLONE_1_NET ) , .Q ( config_bits[250] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_1_ ( .D ( n1013 ) , 
-    .CLK ( TT_CLKCLONE_24_NET ) , .Q ( config_bits[1] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_250_ ( 
+    .D ( TT_SI_HOLD_A_13_NET ) , .CLK ( TT_CLKCLONE_1_NET ) , 
+    .Q ( config_bits[250] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_1_ ( 
+    .D ( TT_SI_HOLD_A_5_NET ) , .CLK ( TT_CLKCLONE_24_NET ) , 
+    .Q ( config_bits[1] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_5_ ( 
     .D ( TT_HOLD_CLOCK_6_NET ) , .CLK ( ZCTSNET_18 ) , .Q ( config_bits[5] ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -1951,9 +1967,9 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_145_ ( .D ( n869 ) ,
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_149_ ( .D ( n865 ) , 
     .CLK ( TT_CLKCLONE_22_NET ) , .Q ( config_bits[149] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_153_ ( .D ( n861 ) , 
-    .CLK ( ZCTSNET_20 ) , .Q ( config_bits[153] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_153_ ( 
+    .D ( TT_SI_HOLD_A_8_NET ) , .CLK ( ZCTSNET_20 ) , 
+    .Q ( config_bits[153] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_157_ ( .D ( n857 ) , 
     .CLK ( ZCTSNET_3 ) , .Q ( config_bits[157] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
@@ -2023,15 +2039,15 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_241_ ( .D ( n773 ) ,
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_245_ ( .D ( n769 ) , 
     .CLK ( TT_CLKCLONE_19_NET ) , .Q ( config_bits[245] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_249_ ( .D ( n765 ) , 
-    .CLK ( TT_CLKCLONE_1_NET ) , .Q ( config_bits[249] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_249_ ( 
+    .D ( TT_SI_HOLD_A_10_NET ) , .CLK ( TT_CLKCLONE_1_NET ) , 
+    .Q ( config_bits[249] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_253_ ( .D ( n761 ) , 
     .CLK ( TT_CLKCLONE_1_NET ) , .Q ( config_bits[253] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_0_ ( .D ( n1014 ) , 
-    .CLK ( TT_CLKCLONE_24_NET ) , .Q ( config_bits[0] ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_0_ ( 
+    .D ( TT_SI_HOLD_A_3_NET ) , .CLK ( TT_CLKCLONE_24_NET ) , 
+    .Q ( config_bits[0] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_4_ ( .D ( n1010 ) , 
     .CLK ( TT_CLKCLONE_24_NET ) , .Q ( config_bits[4] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
@@ -2135,8 +2151,8 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_136_ ( .D ( n878 ) ,
     .CLK ( ZCTSNET_8 ) , .Q ( config_bits[136] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_140_ ( 
-    .D ( TT_HOLD_CLOCK_1_NET ) , .CLK ( ZCTSNET_5 ) , 
-    .Q ( config_bits[140] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+    .D ( TT_SI_HOLD_A_6_NET ) , .CLK ( ZCTSNET_5 ) , .Q ( config_bits[140] ) , 
+    .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_144_ ( .D ( n870 ) , 
     .CLK ( ZCTSNET_21 ) , .Q ( config_bits[144] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
@@ -2221,10 +2237,10 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_248_ ( .D ( n766 ) ,
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 config_bits_reg_252_ ( .D ( n762 ) , 
     .CLK ( TT_CLKCLONE_1_NET ) , .Q ( config_bits[252] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 block01_q_reg ( .D ( block01_N6 ) , 
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 block01_q_reg ( .D ( TT_SI_HOLD_A_0_NET ) , 
     .CLK ( ZCTSNET_20 ) , .Q ( hor_sources_0[2] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 block00_q_reg ( .D ( block00_N6 ) , 
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 block00_q_reg ( .D ( TT_SI_HOLD_A_12_NET ) , 
     .CLK ( TT_CLKCLONE_22_NET ) , .Q ( hor_sources_0[1] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 block70_q_reg ( .D ( block70_N6 ) , 
@@ -2239,7 +2255,7 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 block02_q_reg ( .D ( block02_N6 ) ,
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 block62_q_reg ( .D ( block62_N6 ) , 
     .CLK ( ZCTSNET_15 ) , .Q ( hor_sources_6[3] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 block71_q_reg ( .D ( block71_N6 ) , 
+gf180mcu_fd_sc_mcu7t5v0__dffq_2 block71_q_reg ( .D ( block71_N6 ) , 
     .CLK ( ZCTSNET_15 ) , .Q ( hor_sources_7[2] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 block11_q_reg ( .D ( block11_N6 ) , 
@@ -2281,7 +2297,7 @@ gf180mcu_fd_sc_mcu7t5v0__dffq_1 block40_q_reg ( .D ( block40_N6 ) ,
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 block51_q_reg ( .D ( block51_N6 ) , 
     .CLK ( ZCTSNET_16 ) , .Q ( hor_sources_5[2] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 block52_q_reg ( .D ( block52_N6 ) , 
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 block52_q_reg ( .D ( TT_SI_HOLD_SLEW_0_NET ) , 
     .CLK ( ZCTSNET_21 ) , .Q ( hor_sources_5[3] ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__dffq_1 block50_q_reg ( .D ( block50_N6 ) , 
@@ -2329,7 +2345,7 @@ gf180mcu_fd_sc_mcu7t5v0__inv_1 U1066 ( .I ( optlc_net_221 ) ,
     .ZN ( uio_out[7] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 ctmTdsLR_1_74 ( .I ( n1596 ) , 
     .ZN ( tmp_net2 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__buf_1 ctmTdsLR_1_199 ( .I ( n1919 ) , 
+gf180mcu_fd_sc_mcu7t5v0__buf_3 ctmTdsLR_1_199 ( .I ( n1919 ) , 
     .Z ( uo_out[1] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 HFSBUF_644_4 ( .I ( n1407 ) , 
     .Z ( HFSNET_4 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -2391,19 +2407,19 @@ gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1094 ( .I ( n1058 ) , .ZN ( uo_out[2] ) ,
 gf180mcu_fd_sc_mcu7t5v0__clkbuf_12 ZCTSBUF_12464_117 ( 
     .I ( TT_CLKCLONE_27_NET ) , .Z ( ZCTSNET_0 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1096 ( .I ( n1060 ) , .ZN ( uo_out[3] ) , 
+gf180mcu_fd_sc_mcu7t5v0__clkinv_3 U1096 ( .I ( n1060 ) , .ZN ( uo_out[3] ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__buf_1 ZBUF_1721_inst_96 ( .I ( TT_DATA_74_NET ) , 
     .Z ( ZBUF_1721_0 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1098 ( .I ( n1062 ) , .ZN ( uo_out[4] ) , 
+gf180mcu_fd_sc_mcu7t5v0__clkinv_4 U1098 ( .I ( n1062 ) , .ZN ( uo_out[4] ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__buf_1 ZBUF_173_inst_165 ( .I ( TT_SS_TUNE_0_NET ) , 
+gf180mcu_fd_sc_mcu7t5v0__buf_2 ZBUF_173_inst_165 ( .I ( TT_SS_TUNE_0_NET ) , 
     .Z ( ZBUF_173_0 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1100 ( .I ( n1064 ) , .ZN ( uo_out[5] ) , 
+gf180mcu_fd_sc_mcu7t5v0__clkinv_4 U1100 ( .I ( n1064 ) , .ZN ( uo_out[5] ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkbuf_1 ZCTSBUF_7274_119 ( .I ( ZCTSNET_3 ) , 
     .Z ( ZCTSNET_2 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1102 ( .I ( n1066 ) , .ZN ( uo_out[6] ) , 
+gf180mcu_fd_sc_mcu7t5v0__clkinv_3 U1102 ( .I ( n1066 ) , .ZN ( uo_out[6] ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__nand2_1 ctmTdsLR_3_263 ( .A1 ( tmp_net78 ) , 
     .A2 ( config_bits[98] ) , .ZN ( tmp_net79 ) , .VDD ( VPWR ) , 
@@ -2448,7 +2464,7 @@ gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1119 ( .A1 ( config_bits[223] ) ,
     .ZN ( n1081 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__mux2_1 U1120 ( .I0 ( n1082 ) , .I1 ( n1081 ) , 
     .S ( config_bits[222] ) , .Z ( n1516 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__nor2_1 U1121 ( .A1 ( config_bits[241] ) , 
+gf180mcu_fd_sc_mcu7t5v0__nor2_2 U1121 ( .A1 ( config_bits[241] ) , 
     .A2 ( config_bits[240] ) , .ZN ( n1130 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__inv_1 U1122 ( .I ( config_bits[240] ) , 
     .ZN ( n1894 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -2518,7 +2534,7 @@ gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1149 ( .A1 ( config_bits[219] ) ,
 gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1150 ( .A1 ( config_bits[219] ) , 
     .A2 ( hor_sources_6[3] ) , .B1 ( hor_sources_6[1] ) , .B2 ( n1868 ) , 
     .ZN ( n1091 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__mux2_1 U1151 ( .I0 ( n1092 ) , .I1 ( n1091 ) , 
+gf180mcu_fd_sc_mcu7t5v0__mux2_2 U1151 ( .I0 ( n1092 ) , .I1 ( n1091 ) , 
     .S ( config_bits[218] ) , .Z ( n1483 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__inv_1 U1152 ( .I ( config_bits[207] ) , 
     .ZN ( n1853 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -2710,15 +2726,15 @@ gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1226 ( .A1 ( n1135 ) , .A2 ( n1899 ) ,
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1227 ( .A1 ( config_bits[243] ) , 
     .A2 ( n1137 ) , .B ( config_bits[239] ) , .ZN ( n1138 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1228 ( .A1 ( ui_in[7] ) , .A2 ( n1140 ) , 
-    .B ( n1139 ) , .C ( n1138 ) , .ZN ( n1141 ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1228 ( .A1 ( TT_SS_INBUF_NET ) , 
+    .A2 ( n1140 ) , .B ( n1139 ) , .C ( n1138 ) , .ZN ( n1141 ) , 
+    .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi221_1 U1229 ( .A1 ( TT_SS_TUNE_16_NET ) , 
     .A2 ( n1143 ) , .B1 ( n1142 ) , .B2 ( n1143 ) , .C ( n1141 ) , 
     .ZN ( n1530 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1230 ( .I ( config_bits[99] ) , 
     .ZN ( n1720 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__and2_1 ctmTdsLR_1_370 ( .A1 ( tmp_net165 ) , 
+gf180mcu_fd_sc_mcu7t5v0__and2_2 ctmTdsLR_1_370 ( .A1 ( tmp_net165 ) , 
     .A2 ( tmp_net168 ) , .Z ( n1343 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__nor2_1 U1232 ( .A1 ( config_bits[236] ) , 
     .A2 ( config_bits[235] ) , .ZN ( n1160 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -2805,9 +2821,9 @@ gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1264 ( .A1 ( n1166 ) , .A2 ( n1891 ) ,
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1265 ( .A1 ( config_bits[238] ) , 
     .A2 ( n1168 ) , .B ( config_bits[234] ) , .ZN ( n1169 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1266 ( .A1 ( ui_in[7] ) , .A2 ( n1171 ) , 
-    .B ( n1170 ) , .C ( n1169 ) , .ZN ( n1172 ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1266 ( .A1 ( TT_SS_INBUF_NET ) , 
+    .A2 ( n1171 ) , .B ( n1170 ) , .C ( n1169 ) , .ZN ( n1172 ) , 
+    .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi221_1 U1267 ( .A1 ( n1516 ) , .A2 ( n1174 ) , 
     .B1 ( n1173 ) , .B2 ( n1174 ) , .C ( n1172 ) , .ZN ( n1531 ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -2944,9 +2960,9 @@ gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1320 ( .A1 ( config_bits[252] ) ,
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1321 ( .A1 ( config_bits[253] ) , 
     .A2 ( n1210 ) , .B ( config_bits[249] ) , .ZN ( n1211 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1322 ( .A1 ( ui_in[7] ) , .A2 ( n1213 ) , 
-    .B ( n1212 ) , .C ( n1211 ) , .ZN ( n1214 ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1322 ( .A1 ( TT_SS_INBUF_NET ) , 
+    .A2 ( n1213 ) , .B ( n1212 ) , .C ( n1211 ) , .ZN ( n1214 ) , 
+    .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi221_1 U1323 ( .A1 ( TT_SS_TUNE_16_NET ) , 
     .A2 ( n1216 ) , .B1 ( n1215 ) , .B2 ( n1216 ) , .C ( n1214 ) , 
     .ZN ( n1543 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -2955,7 +2971,7 @@ gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1324 ( .I ( config_bits[101] ) ,
 gf180mcu_fd_sc_mcu7t5v0__aoi21_1 ctmTdsLR_1_439 ( .A1 ( ui_in[5] ) , 
     .A2 ( n1160 ) , .B ( tmp_net220 ) , .ZN ( n1151 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__nor2_1 U1326 ( .A1 ( config_bits[246] ) , 
+gf180mcu_fd_sc_mcu7t5v0__nor2_2 U1326 ( .A1 ( config_bits[246] ) , 
     .A2 ( config_bits[245] ) , .ZN ( n1233 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__inv_1 U1327 ( .I ( config_bits[245] ) , 
     .ZN ( n1902 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3041,9 +3057,9 @@ gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1358 ( .A1 ( n1239 ) , .A2 ( n1905 ) ,
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1359 ( .A1 ( config_bits[248] ) , 
     .A2 ( n1241 ) , .B ( config_bits[244] ) , .ZN ( n1242 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1360 ( .A1 ( ui_in[7] ) , .A2 ( n1244 ) , 
-    .B ( n1243 ) , .C ( n1242 ) , .ZN ( n1245 ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1360 ( .A1 ( TT_SS_INBUF_NET ) , 
+    .A2 ( n1244 ) , .B ( n1243 ) , .C ( n1242 ) , .ZN ( n1245 ) , 
+    .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi221_1 U1361 ( .A1 ( TT_SS_TUNE_16_NET ) , 
     .A2 ( n1247 ) , .B1 ( n1246 ) , .B2 ( TT_SS_TUNE_12_NET ) , .C ( n1245 ) , 
     .ZN ( n1545 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3082,7 +3098,7 @@ gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1374 ( .A1 ( n1254 ) , .A2 ( n1256 ) ,
     .B ( TT_DATA_61_NET ) , .ZN ( n1255 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi21_1 U1375 ( .A1 ( n1257 ) , .A2 ( n1256 ) , 
     .B ( n1255 ) , .ZN ( block02_N6 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__nor2_1 U1376 ( .A1 ( config_bits[231] ) , 
+gf180mcu_fd_sc_mcu7t5v0__nor2_2 U1376 ( .A1 ( config_bits[231] ) , 
     .A2 ( config_bits[230] ) , .ZN ( n1274 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__inv_1 U1377 ( .I ( config_bits[230] ) , 
     .ZN ( n1881 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3170,9 +3186,9 @@ gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1409 ( .A1 ( n1280 ) , .A2 ( n1886 ) ,
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1410 ( .A1 ( config_bits[233] ) , 
     .A2 ( n1282 ) , .B ( config_bits[229] ) , .ZN ( n1283 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1411 ( .A1 ( ui_in[7] ) , .A2 ( n1285 ) , 
-    .B ( n1284 ) , .C ( n1283 ) , .ZN ( n1286 ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1411 ( .A1 ( TT_SS_INBUF_NET ) , 
+    .A2 ( n1285 ) , .B ( n1284 ) , .C ( n1283 ) , .ZN ( n1286 ) , 
+    .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi221_1 U1412 ( .A1 ( n1516 ) , .A2 ( n1288 ) , 
     .B1 ( n1287 ) , .B2 ( n1288 ) , .C ( n1286 ) , .ZN ( n1557 ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3181,7 +3197,7 @@ gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1413 ( .I ( config_bits[103] ) ,
 gf180mcu_fd_sc_mcu7t5v0__nand2_1 ctmTdsLR_5_374 ( .A1 ( config_bits[199] ) , 
     .A2 ( hor_sources_1[2] ) , .ZN ( tmp_net167 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__nor2_1 U1415 ( .A1 ( config_bits[226] ) , 
+gf180mcu_fd_sc_mcu7t5v0__nor2_2 U1415 ( .A1 ( config_bits[226] ) , 
     .A2 ( config_bits[225] ) , .ZN ( n1305 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__inv_1 U1416 ( .I ( config_bits[225] ) , 
     .ZN ( n1876 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3266,9 +3282,9 @@ gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1447 ( .A1 ( n1311 ) , .A2 ( n1878 ) ,
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1448 ( .A1 ( config_bits[228] ) , 
     .A2 ( n1313 ) , .B ( config_bits[224] ) , .ZN ( n1314 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1449 ( .A1 ( ui_in[7] ) , .A2 ( n1316 ) , 
-    .B ( n1315 ) , .C ( n1314 ) , .ZN ( n1317 ) , .VDD ( VPWR ) , 
-    .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__aoi211_1 U1449 ( .A1 ( TT_SS_INBUF_NET ) , 
+    .A2 ( n1316 ) , .B ( n1315 ) , .C ( n1314 ) , .ZN ( n1317 ) , 
+    .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi221_1 U1450 ( .A1 ( n1516 ) , .A2 ( n1319 ) , 
     .B1 ( n1318 ) , .B2 ( n1319 ) , .C ( n1317 ) , .ZN ( n1559 ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3289,7 +3305,7 @@ gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1456 ( .A1 ( n1325 ) ,
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1457 ( .I ( config_bits[151] ) , 
     .ZN ( n1784 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi21_1 ctmTdsLR_1_375 ( .A1 ( n1085 ) , 
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 ctmTdsLR_1_375 ( .A1 ( n1085 ) , 
     .A2 ( n1848 ) , .B ( tmp_net171 ) , .ZN ( n1375 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1459 ( .A1 ( config_bits[151] ) , 
@@ -3465,7 +3481,7 @@ gf180mcu_fd_sc_mcu7t5v0__mux2_1 U1526 ( .I0 ( config_bits[28] ) ,
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1527 ( .A1 ( n1368 ) , .A2 ( n1370 ) , 
     .B ( TT_DATA_59_NET ) , .ZN ( n1369 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi21_1 U1528 ( .A1 ( n1371 ) , .A2 ( n1370 ) , 
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 U1528 ( .A1 ( n1371 ) , .A2 ( n1370 ) , 
     .B ( n1369 ) , .ZN ( block21_N6 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1529 ( .I ( config_bits[113] ) , 
     .ZN ( n1738 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3583,7 +3599,7 @@ gf180mcu_fd_sc_mcu7t5v0__mux2_1 U1574 ( .I0 ( config_bits[40] ) ,
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1575 ( .A1 ( n1400 ) , .A2 ( n1402 ) , 
     .B ( TT_DATA_18_NET ) , .ZN ( n1401 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi21_1 U1576 ( .A1 ( n1403 ) , .A2 ( n1402 ) , 
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 U1576 ( .A1 ( n1403 ) , .A2 ( n1402 ) , 
     .B ( n1401 ) , .ZN ( block31_N6 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1577 ( .I ( config_bits[119] ) , 
     .ZN ( n1744 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3622,7 +3638,7 @@ gf180mcu_fd_sc_mcu7t5v0__mux2_1 U1590 ( .I0 ( config_bits[44] ) ,
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1591 ( .A1 ( n1412 ) , .A2 ( n1414 ) , 
     .B ( TT_DATA_18_NET ) , .ZN ( n1413 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi21_1 U1592 ( .A1 ( n1415 ) , .A2 ( n1414 ) , 
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 U1592 ( .A1 ( n1415 ) , .A2 ( n1414 ) , 
     .B ( n1413 ) , .ZN ( block32_N6 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1593 ( .I ( TT_SS_TUNE_1_NET ) , 
     .ZN ( n1441 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3789,7 +3805,7 @@ gf180mcu_fd_sc_mcu7t5v0__nand2_1 ctmTdsLR_4_208 ( .A1 ( TT_DATA_98_NET ) ,
     .A2 ( n1730 ) , .ZN ( tmp_net36 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1659 ( .A1 ( n1457 ) , .A2 ( n1459 ) , 
     .B ( TT_DATA_57_NET ) , .ZN ( n1458 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi21_1 U1660 ( .A1 ( n1460 ) , .A2 ( n1459 ) , 
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 U1660 ( .A1 ( n1460 ) , .A2 ( n1459 ) , 
     .B ( n1458 ) , .ZN ( block50_N6 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1661 ( .I ( config_bits[129] ) , 
     .ZN ( n1757 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3826,7 +3842,7 @@ gf180mcu_fd_sc_mcu7t5v0__mux2_1 U1674 ( .I0 ( config_bits[64] ) ,
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1675 ( .A1 ( n1467 ) , .A2 ( n1469 ) , 
     .B ( TT_DATA_58_NET ) , .ZN ( n1468 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi21_1 U1676 ( .A1 ( n1470 ) , .A2 ( n1469 ) , 
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 U1676 ( .A1 ( n1470 ) , .A2 ( n1469 ) , 
     .B ( n1468 ) , .ZN ( block51_N6 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1677 ( .I ( config_bits[131] ) , 
     .ZN ( n1760 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -3865,9 +3881,9 @@ gf180mcu_fd_sc_mcu7t5v0__mux2_1 U1690 ( .I0 ( config_bits[68] ) ,
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__oai21_1 U1691 ( .A1 ( n1479 ) , .A2 ( n1481 ) , 
     .B ( TT_DATA_58_NET ) , .ZN ( n1480 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi21_1 U1692 ( .A1 ( n1482 ) , .A2 ( n1481 ) , 
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 U1692 ( .A1 ( n1482 ) , .A2 ( n1481 ) , 
     .B ( n1480 ) , .ZN ( block52_N6 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1693 ( .I ( TT_SS_TUNE_15_NET ) , 
+gf180mcu_fd_sc_mcu7t5v0__clkinv_2 U1693 ( .I ( TT_SS_TUNE_15_NET ) , 
     .ZN ( n1507 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1694 ( .I ( config_bits[133] ) , 
     .ZN ( n1763 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
@@ -4266,7 +4282,7 @@ gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1855 ( .A1 ( TT_DATA_62_NET ) ,
     .ZN ( n1601 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__clkinv_1 U1856 ( .I ( n1601 ) , .ZN ( n1010 ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__buf_1 HFSBUF_5020_40 ( .I ( TT_DATA_1_NET ) , 
+gf180mcu_fd_sc_mcu7t5v0__buf_2 HFSBUF_5020_40 ( .I ( TT_DATA_1_NET ) , 
     .Z ( HFSNET_40 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi22_1 U1858 ( .A1 ( TT_DATA_62_NET ) , 
     .A2 ( config_bits[5] ) , .B1 ( config_bits[1] ) , .B2 ( TT_DATA_86_NET ) , 
@@ -5287,7 +5303,7 @@ gf180mcu_fd_sc_mcu7t5v0__oai22_1 U2232 ( .A1 ( TT_DATA_70_NET ) ,
 gf180mcu_fd_sc_mcu7t5v0__oai22_1 U2233 ( .A1 ( TT_DATA_70_NET ) , 
     .A2 ( n1911 ) , .B1 ( n1910 ) , .B2 ( TT_DATA_78_NET ) , .ZN ( n761 ) , 
     .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__buf_1 HFSBUF_4_0 ( .I ( aps_rename_1_ ) , 
+gf180mcu_fd_sc_mcu7t5v0__buf_3 HFSBUF_4_0 ( .I ( aps_rename_1_ ) , 
     .Z ( uo_out[0] ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi21_1 ctmTdsLR_2_226 ( .A1 ( TT_DATA_6_NET ) , 
     .A2 ( config_bits[167] ) , .B ( tmp_net52 ) , .ZN ( tmp_net53 ) , 
@@ -5297,7 +5313,7 @@ gf180mcu_fd_sc_mcu7t5v0__nand2_1 ctmTdsLR_3_227 ( .A1 ( tmp_net51 ) ,
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__nand2_1 ctmTdsLR_4_228 ( .A1 ( TT_DATA_27_NET ) , 
     .A2 ( n1804 ) , .ZN ( tmp_net51 ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
-gf180mcu_fd_sc_mcu7t5v0__aoi21_1 ctmTdsLR_1_229 ( .A1 ( n1438 ) , 
+gf180mcu_fd_sc_mcu7t5v0__aoi21_2 ctmTdsLR_1_229 ( .A1 ( n1438 ) , 
     .A2 ( n1752 ) , .B ( tmp_net56 ) , .ZN ( n1445 ) , .VDD ( VPWR ) , 
     .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__aoi21_1 ctmTdsLR_2_230 ( .A1 ( TT_DATA_6_NET ) , 
@@ -5905,6 +5921,38 @@ gf180mcu_fd_sc_mcu7t5v0__buf_2 TT_SS_TUNE_22 ( .I ( n1347 ) ,
     .Z ( TT_SS_TUNE_22_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_HOLD_SS_MARGIN_0 ( .I ( n824 ) , 
     .Z ( TT_HOLD_SS_MARGIN_0_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dlya_1 TT_SI_HOLD_A_0 ( .I ( block01_N6 ) , 
+    .Z ( TT_SI_HOLD_A_0_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dlya_1 TT_SI_HOLD_A_1 ( .I ( n867 ) , 
+    .Z ( TT_SI_HOLD_A_1_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__dlya_1 TT_SI_HOLD_A_2 ( .I ( n863 ) , 
+    .Z ( TT_SI_HOLD_A_2_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_3 ( .I ( n1014 ) , 
+    .Z ( TT_SI_HOLD_A_3_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_4 ( .I ( n1012 ) , 
+    .Z ( TT_SI_HOLD_A_4_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_5 ( .I ( n1013 ) , 
+    .Z ( TT_SI_HOLD_A_5_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_6 ( .I ( TT_HOLD_CLOCK_1_NET ) , 
+    .Z ( TT_SI_HOLD_A_6_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_7 ( .I ( n868 ) , 
+    .Z ( TT_SI_HOLD_A_7_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_8 ( .I ( n861 ) , 
+    .Z ( TT_SI_HOLD_A_8_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_9 ( .I ( n871 ) , 
+    .Z ( TT_SI_HOLD_A_9_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_10 ( .I ( n765 ) , 
+    .Z ( TT_SI_HOLD_A_10_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_11 ( .I ( n864 ) , 
+    .Z ( TT_SI_HOLD_A_11_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_12 ( .I ( block00_N6 ) , 
+    .Z ( TT_SI_HOLD_A_12_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_A_13 ( .I ( n764 ) , 
+    .Z ( TT_SI_HOLD_A_13_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SS_INBUF ( .I ( ui_in[7] ) , 
+    .Z ( TT_SS_INBUF_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
+gf180mcu_fd_sc_mcu7t5v0__buf_1 TT_SI_HOLD_SLEW_0 ( .I ( block52_N6 ) , 
+    .Z ( TT_SI_HOLD_SLEW_0_NET ) , .VDD ( VPWR ) , .VSS ( VGND ) ) ;
 endmodule
 
 
