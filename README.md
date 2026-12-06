@@ -1,42 +1,53 @@
-![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
+# Tiny FPGA
 
-# Tiny Tapeout Verilog Project Template
+**A 24-block FPGA on one Tiny Tapeout GF180 tile**
 
-- [Read the documentation for project](docs/info.md)
+![Routed Tiny FPGA tile rendered from the final GF180 GDS in KLayout](docs/assets/tiny-fpga-layout.png)
 
-## What is Tiny Tapeout?
+Tiny FPGA is a small programmable logic fabric for experimenting with LUTs,
+routing and feedback. It runs at **20 MHz** and loads its configuration through
+the Tiny Tapeout GPIO pins. The same fabric can implement different circuits by
+loading a new truth table and routing configuration for each block.
 
-Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get your digital and analog designs manufactured on a real chip.
+[Design and pinout](docs/info.md) · [Packaged tile](layout/final/) · [RTL testbench](test/tb_fpga_serial_adder.sv)
 
-To learn more and get started, visit https://tinytapeout.com.
+## How signals move
 
-## Set up your Verilog project
+The fabric has **eight rows and three columns**. Each logic block contains a
+two-input LUT and a flip-flop. Each LUT input picks from two horizontal tracks
+in its row and two vertical tracks in its column. The flip-flop captures the
+LUT result on each rising edge. Track multiplexers can route that result back
+to the same block or onward to other blocks. An output bank selector exposes
+eight registered outputs at a time on `uo[7:0]`.
 
-1. Add your Verilog files to the `src` folder.
-2. Edit the [info.yaml](info.yaml) and update information about your project, paying special attention to the `source_files` and `top_module` properties. If you are upgrading an existing Tiny Tapeout project, check out our [online info.yaml migration tool](https://tinytapeout.github.io/tt-yaml-upgrade-tool/).
-3. Edit [docs/info.md](docs/info.md) and add a description of your project.
-4. Adapt the testbench to your design. See [test/README.md](test/README.md) for more information.
+Configuration takes **64 clock edges**. With `uio[4]` high, the host sends four
+bits per edge on `uio[3:0]`. Lowering `uio[4]` holds the 256-bit configuration
+and starts normal operation on the next rising edge. Runtime inputs arrive on
+`ui[7:0]`. The project documentation includes the configuration fields and an
+example bitstream for an 8-bit bit-serial adder. [Configuration and example](docs/info.md)
 
-The GitHub action will automatically build the ASIC files using [LibreLane](https://www.zerotoasiccourse.com/terminology/librelane/).
+## Run the RTL test
 
-## Enable GitHub actions to build the results page
+With Icarus Verilog installed, run this from the repository root.
 
-- [Enabling GitHub Pages](https://tinytapeout.com/faq/#my-github-action-is-failing-on-the-pages-part)
+```sh
+bash test/run_fpga.sh
+```
 
-## Resources
+The test loads one adder configuration and checks all **131,072** combinations
+of two 8-bit operands and a one-bit carry-in, plus three demonstration cases.
+It checks both the bit-by-bit sum and the final carry.
 
-- [FAQ](https://tinytapeout.com/faq/)
-- [Digital design lessons](https://tinytapeout.com/digital_design/)
-- [Learn how semiconductors work](https://tinytapeout.com/siliwiz/)
-- [Join the community](https://tinytapeout.com/discord)
-- [Build your design locally](https://www.tinytapeout.com/guides/local-hardening/)
+## Tapeout flow
 
-## What next?
+The design targets a **1 × 1 tile** on the **TTGF26c** shuttle. Synopsys Design
+Compiler mapped the RTL to the GF180 7-track standard-cell library, and
+IC Compiler II placed and routed the full tile. The repository contains the
+resulting GDS, its matching LEF and the gate-level Verilog netlist.
 
-- [Submit your design to the next shuttle](https://app.tinytapeout.com/).
-- Edit [this README](README.md) and explain your design, how it works, and how to test it.
-- Share your project on your social network of choice:
-  - LinkedIn [#tinytapeout](https://www.linkedin.com/search/results/content/?keywords=%23tinytapeout) [@TinyTapeout](https://www.linkedin.com/company/100708654/)
-  - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
-  - X (formerly Twitter) [#tinytapeout](https://twitter.com/hashtag/tinytapeout) [@tinytapeout](https://twitter.com/tinytapeout)
-  - Bluesky [@tinytapeout.com](https://bsky.app/profile/tinytapeout.com)
+Tiny Tapeout Actions packages those files, runs Precheck and tests the exported
+netlist with the same adder testbench. [Custom GDS workflow](.github/workflows/gds.yaml)
+
+## License
+
+[Apache License 2.0](LICENSE)
